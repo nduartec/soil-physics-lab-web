@@ -1,6 +1,6 @@
 <!doctype html>
 <html lang="es"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Soil Physics Lab</title>
+<title>Hidro Soil Lab</title>
 <style>
 *{box-sizing:border-box}body{margin:0;background:#f5f5ec;color:#183e35;font:16px/1.5 system-ui}header{background:#143d34;color:white}main,nav{max-width:990px;margin:auto;padding:22px}nav,section,label,article{display:flex;align-items:center;justify-content:space-between;gap:14px}nav{font:bold 21px Georgia}select,input,button{font:inherit;color:inherit;background:white;border:1px solid #b6c6bb;border-radius:8px;padding:9px}select{color:#173d32;font:15px system-ui}small{font:bold 12px monospace;letter-spacing:2px;color:#88603b}h1{font:normal clamp(32px,5vw,54px) Georgia;margin:10px 0}h2{font:24px Georgia;margin:0 0 16px}section{align-items:stretch;margin:24px 0}aside,article,details{background:white;border:1px solid #dbe1d6;border-radius:18px;padding:24px}aside{flex:1}label{margin:14px 0}input{width:96px;text-align:right}button,select,summary{cursor:pointer}button{background:#164f42;color:white;padding:10px 17px}article{background:#e4eee6;flex-wrap:wrap}strong{display:block;font-size:25px;font-weight:550}figure{display:flex;align-items:center;gap:26px;margin:20px 0}#bar{width:30%;height:190px;outline:1px solid #aac2b5;overflow:hidden;border-radius:7px}#bar div{background:#dce8df}#bar div+div{background:#3893b3}#bar div:last-child{background:repeating-linear-gradient(45deg,#a86740,#a86740 5px,#af744e 5px,#af744e 8px)}#key{flex:1}#key p{display:flex;justify-content:space-between;border-bottom:2px solid #dce8df;padding-bottom:5px}#key p+p{border-color:#3893b3}#key p:last-child{border-color:#a86740}details{margin-top:18px}summary{font-weight:bold}#error{color:#982f20}footer{padding:25px 4px} [hidden]{display:none}
 @media(max-width:730px){section{flex-direction:column}main,nav{padding:16px}aside,article{padding:17px}nav{font-size:18px}select{max-width:45%}figure{gap:15px}}
@@ -10,7 +10,7 @@ details p{max-width:77ch}summary{cursor:pointer}.experiment{border-top:4px solid
 #results dl{margin:8px 0}#results dl div{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:8px 0;border-bottom:1px solid #dce6db;font-size:15px}dd{margin:0;font-weight:bold;white-space:nowrap}
 #copytheta{background:white;color:#174638;margin:4px 6px 4px 0}#invalid,#badcopy{color:#942e12}aside{min-width:0}input{flex-shrink:0}
 </style>
-<header><nav><a href="#home">◒ &nbsp; Soil Physics Lab</a><select id="language" aria-label="Idioma / Language / Idioma"><option value="es">Español</option><option value="en">English</option><option value="pt-BR">Português (BR)</option></select></nav></header>
+<header><nav><a href="#home">◒ &nbsp; Hidro Soil Lab</a><select id="language" aria-label="Idioma / Language / Idioma"><option value="es">Español</option><option value="en">English</option><option value="pt-BR">Português (BR)</option></select></nav></header>
 <style>
 a{color:inherit;text-decoration:none}nav a{display:flex;align-items:center;gap:10px}nav svg{width:31px}
 #home{padding-top:38px}.hero{display:grid;grid-template-columns:1.2fr 1fr;align-items:center;gap:24px}
@@ -22,7 +22,7 @@ a{color:inherit;text-decoration:none}nav a{display:flex;align-items:center;gap:1
 @media(max-width:730px){.hero,.cards{grid-template-columns:1fr}.hero svg{max-width:290px;justify-self:center}.hero{gap:0}#home{padding-top:20px}.hero h1{font-size:39px}}
 </style>
 <main id="home">
-<div class="hero"><div><small data-l="0"></small><h1 data-l="1"></h1><p data-l="2"></p></div>
+<div class="hero"><div><small data-l="0"></small><h1>Hidro Soil Lab</h1><p data-x="intro"></p></div>
 <svg viewBox="0 0 400 250" aria-hidden="true">
 <defs><pattern id="grain" width="31" height="25" patternUnits="userSpaceOnUse"><circle cx="5" cy="8" r="2" fill="#ffdfa3"/><path d="M16 19l5 -3" stroke="#522f22" stroke-width="3"/></pattern><clipPath id="cut"><rect x="12" y="7" width="375" height="230" rx="110"/></clipPath></defs>
 <g clip-path="url(#cut)"><rect width="400" height="250" fill="#e1ebdd"/><circle cx="293" cy="62" r="36" fill="#edb852"/>
@@ -31,9 +31,9 @@ a{color:inherit;text-decoration:none}nav a{display:flex;align-items:center;gap:1
 <path d="M0 98 Q120 70 210 110T400 98V250H0" fill="url(#grain)" opacity=".52"/>
 <g stroke="#f5dbad" fill="none" stroke-width="2"><path d="M136 92q-14 33 7 56t-3 61m-13-98l-32 29 -2 18m44-27l41 15 14 20m-44-8l-32 18 -4 14M288 126l-10 21 17 32 -14 26m3-49l-30 15"/></g>
 <path d="M136 94Q125 45 91 43Q92 79 136 82Q140 41 175 28Q179 69 136 82M288 128Q294 82 323 78Q322 109 288 115Q281 88 260 85Q261 111 288 115" fill="#174637"/></g></svg></div>
-<div class="cards"><a href="#masa"><small data-t="0"></small><h2 data-t="1"></h2><p data-l="3"></p><span data-l="5"></span></a>
+<h2 class="area" data-x="soils"></h2><div class="cards"><a href="#masa"><small data-t="0"></small><h2 data-t="1"></h2><p data-l="3"></p><span data-l="5"></span></a>
 <a href="#agua"><small class="mod"></small><h2 data-w="0"></h2><p data-w="1"></p><span data-l="5"></span></a><a href="#darcy"><small data-l="6"></small><h2 data-l="7"></h2><p data-l="4"></p><span data-l="5"></span></a></div>
-<details><summary data-l="8"></summary><p data-l="9"></p></details></main>
+<h2 class="area" data-x="irrig"></h2><div class="cards blue"><a href="#riego"><small>R · 01</small><h2 data-x="spr"></h2><p data-x="desc"></p><span data-l="5"></span></a></div><details><summary data-l="8"></summary><p data-l="9"></p></details></main>
 <main id="masa" hidden><a class="back" href="#home" data-l="10"></a><small data-t="0"></small><h1 data-t="1"></h1><p data-t="2"></p>
 <details open><summary data-w="26"></summary><p data-w="38"></p><p data-w="39"></p></details><section><aside><h2 data-t="3"></h2>
 <label><span data-t="4"></span><input value="100" inputmode="decimal"></label>
@@ -44,9 +44,9 @@ a{color:inherit;text-decoration:none}nav a{display:flex;align-items:center;gap:1
 <aside><h2 data-t="9"></h2><p role="alert" id="error" data-t="10" hidden></p>
 <figure><div id="bar" aria-hidden="true"><div></div><div></div><div></div></div><div id="key"><p><span data-t="11"></span><b></b></p><p><span data-t="12"></span><b></b></p><p><span data-t="13"></span><b></b></p></div></figure>
 <span data-t="14"></span></aside></section>
-<article aria-live="polite"><div><span data-t="15"></span><strong></strong></div><div><span data-t="16"></span><strong></strong></div><div><span data-t="17"></span><strong></strong></div><div><span data-t="18"></span><strong></strong></div></article>
+<article aria-live="polite"><div><span data-t="15"></span><strong></strong></div><div><span data-t="16"></span><strong></strong></div><div><span data-t="17"></span><strong></strong></div><div><span data-t="18"></span><strong></strong></div><div><span data-x="free"></span><strong></strong></div><div><span data-x="frac"></span><strong></strong></div></article><p data-x="airnote"></p>
 <details><summary data-t="19"></summary><p data-t="20"></p>
-ρᵦ = Mₛ / V &nbsp; · &nbsp; n = 1 − ρᵦ / ρₛ<br>θ = (M − Mₛ) / (ρw V) &nbsp; · &nbsp; S = θ / n</details>
+ρᵦ = Mₛ / V &nbsp; · &nbsp; n = 1 − ρᵦ / ρₛ<br>θ = (M − Mₛ) / (ρw V) &nbsp; · &nbsp; S = θ / n<br>εₐ = Vₐ / V = n − θ &nbsp; · &nbsp; Vₐ / Vₚ = 1 − S</details>
 <footer data-t="21"></footer><details class="experiment" open><summary data-w="27"></summary><p data-w="40"></p><h3 data-w="28"></h3><p data-w="41"></p><h3 data-w="31"></h3><label><span data-w="32"></span><input class="observed" inputmode="decimal"></label><p class="difference" aria-live="polite"></p></details></main>
 <main hidden id="agua"><a href="#home" class="back" data-l="10"></a><small class="mod"></small><h1 data-w="0"></h1><p data-w="1"></p><details open><summary data-w="26"></summary><p data-w="42"></p><p data-w="43"></p></details><section><aside><h2 data-w="2"></h2><label><span data-w="3"></span><input class="param" inputmode="decimal" value="35"></label><label><span data-w="4"></span><input class="param" inputmode="decimal" value="15"></label><label><span data-w="5"></span><input class="param" inputmode="decimal" value="22"></label><label><span data-w="6"></span><input class="param" inputmode="decimal" value="60"></label><label><span data-w="7"></span><input class="param" inputmode="decimal" value="50"></label><p data-w="30"></p><button id="copytheta" data-w="8"></button><button id="resetwater" data-t="8"></button><p hidden id="badcopy" role="alert" data-w="9"></p></aside><aside><h2 data-w="11"></h2><p hidden id="invalid" role="alert" data-w="10"></p><div id="results" aria-live="polite"><h3 id="status"></h3><div id="track"><div id="used"></div><div id="limit"></div></div><p data-w="12"></p><dl><div><dt data-w="18"></dt><dd class="metric"></dd></div><div><dt data-w="19"></dt><dd class="metric"></dd></div><div><dt data-w="20"></dt><dd class="metric"></dd></div><div><dt data-w="21"></dt><dd class="metric"></dd></div><div><dt data-w="22"></dt><dd class="metric"></dd></div><div><dt data-w="23"></dt><dd class="metric"></dd></div><div><dt id="gap"></dt><dd class="metric"></dd></div></dl></div></aside></section><details><summary data-t="19"></summary><p id="formula"></p><p>θcrit = θCC − p (θCC − θPMP)<br>D = min(CTA, max(0, θCC − θ) × Z)<br>W = θ × Z</p><a style="text-decoration:underline" href="https://www.fao.org/4/x0490e/x0490e0e.htm" target="_blank" rel="noopener">FAO-56 · 8 · (82–83)</a></details><footer data-w="29"></footer><details class="experiment" open><summary data-w="27"></summary><p data-w="44"></p><h3 data-w="28"></h3><p data-w="45"></p><h3 data-w="31"></h3><label><span data-w="33"></span><input class="observed" inputmode="decimal"></label><p class="difference" aria-live="polite"></p></details></main>
 <main id="darcy" hidden><a class="back" href="#home" data-l="10"></a>
@@ -66,6 +66,52 @@ a{color:inherit;text-decoration:none}nav a{display:flex;align-items:center;gap:1
 <span data-l="18"></span></aside></section>
 <article aria-live="polite"><div><span data-l="19"></span><output></output></div><div><span data-l="20"></span><output></output></div><div><span data-l="21"></span><output></output></div></article>
 <details><summary data-t="19"></summary><p>i = ΔH / L &nbsp; · &nbsp; q = Kₛ i &nbsp; · &nbsp; Q = q A</p><p data-l="22"></p></details><footer data-l="23"></footer><details class="experiment" open><summary data-w="27"></summary><p data-w="48"></p><h3 data-w="28"></h3><p data-w="49"></p><h3 data-w="31"></h3><label><span data-w="34"></span><input class="observed" inputmode="decimal"></label><p class="difference" aria-live="polite"></p></details></main>
+<style>
+nav a{font-size:clamp(16px,4vw,23px)}#masa article{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(205px,100%),1fr));gap:23px}#masa article[hidden]{display:none}
+.area{display:flex;align-items:center;gap:16px;margin:32px 0 12px;font:32px Georgia}.area:after{content:"";flex:1;border-top:1px solid #bdccc0}
+#home .blue a{background:#164966;color:white;position:relative;overflow:hidden;padding:28px!important}
+.blue a:after{content:"";position:absolute;inset:0 0 0 62%;background:repeating-radial-gradient(circle at 70% 100%,transparent 0 19px,#8cd9f64d 20px 21px)}
+.blue a p{color:#e0f4fa;max-width:590px}.blue a span,.blue a small{color:#a6e2f6}
+#riego{color:#153d56}#riego button{background:#165878}#riego button:hover{background:#10384b}
+#riego .switch{display:flex;gap:6px;padding:5px;background:#dde7eb;border-radius:14px;margin-top:22px}
+#riego .switch button{flex:1;border:0;font-weight:600}#riego button[aria-pressed=false]{background:transparent;color:#19455b}
+#riego textarea{font:16px/1.55 monospace;width:100%;border:1px solid #aac4cf;border-radius:10px;padding:14px;resize:vertical;color:#10384b;background:#f6fafb}
+#riego select{max-width:58%}#riego input{width:112px;max-width:55%}#riego .actions{display:flex;flex-wrap:wrap;gap:10px;margin:14px 0}
+#riego small{color:#215875}#riego .note{font-size:14px;color:#4b6771}#riego .metrics{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(185px,100%),1fr));background:#153f57;color:white;border-radius:18px;padding:24px;gap:20px}
+.metrics span{color:#c7e5f0;font-size:14px}.metrics b{display:block;font-size:24px;font-weight:500}
+#riego canvas{display:block;width:100%;height:auto}#riego .charts{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(315px,100%),1fr));gap:16px;margin:18px 0}
+#riego [hidden]{display:none!important}#riego table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums;text-align:right;white-space:nowrap}
+#riego th,#riego td{padding:10px;border-bottom:1px solid #ccdce0}#riego tr.current{background:#d6f0ef;font-weight:bold}
+#riego .scroll{overflow:auto}#bad{color:#932912;background:#ffebdb;padding:16px}#riego a{text-decoration:underline}
+#riego dl div{display:flex;justify-content:space-between;gap:8px;padding:9px 0;border-bottom:1px solid #dae3e6}
+@media print{header,.actions,.back,.switch,textarea{display:none!important}body{background:white}#riego .metrics{background:white;color:black}.metrics span{color:black}aside,details,.metrics{break-inside:avoid}#riego .charts{grid-template-columns:1fr 1fr}#riego .scroll{overflow:visible}#riego table{font-size:11px}#riego th,#riego td{padding:4px}#riego .switch button[aria-pressed=false]{display:none}#riego .switch{display:block!important}#riego #raw{display:block!important;white-space:pre-wrap;overflow-wrap:anywhere}}
+</style>
+<main id="riego" hidden><a class="back" href="#home" data-l="10"></a><small>R · 01</small><h1 data-x="spr"></h1><p data-x="desc"></p>
+<div class="switch"><button id="rad" data-x="rad"></button><button id="field" data-x="field"></button></div>
+<section><aside><h2 data-x="setup"></h2>
+<label><span data-x="model"></span><input id="noz" maxlength="80"></label>
+<label><span data-x="pressure"></span><input id="press" inputmode="decimal"></label>
+<label class="radial"><span data-x="flow"></span><input id="dis" inputmode="decimal"></label>
+<label><span data-x="unit"></span><select id="unit"><option>mm/h</option><option>mm</option><option>mL</option></select></label>
+<label><span data-x="minutes"></span><input id="duration" value="30" inputmode="decimal"></label>
+<label id="mouth"><span data-x="diam"></span><input id="diameter" value="10" inputmode="decimal"></label>
+<label><span data-x="goal"></span><input id="target" value="10" inputmode="decimal"></label>
+<div class="radial"><label><span data-x="arr"></span><select id="styleS"><option value="0" data-x="rect"></option><option value="1" data-x="stag"></option></select></label>
+<label><span data-x="sp"></span><input id="sx" value="12" inputmode="decimal"></label>
+<label><span data-x="lat"></span><input id="sy" value="12" inputmode="decimal"></label></div></aside>
+<aside><h2 data-x="data"></h2><label id="instructions" for="readings"></label><p class="note" data-x="sep"></p>
+<textarea id="readings" rows="9" spellcheck="false" wrap="off"></textarea><pre id="raw" hidden></pre>
+<div class="actions"><button data-x="demo" id="demo"></button><button data-x="clear" id="clear"></button></div><p id="source" class="note"></p></aside></section>
+<div id="bad" role="alert" hidden></div>
+<div id="calc"><div class="metrics" id="metrics" aria-live="polite"></div>
+<div class="charts"><aside class="radial"><h2 data-x="profile"></h2><canvas id="line" width="700" height="470"></canvas><dl id="balance"></dl></aside>
+<aside><h2 data-x="map"></h2><canvas id="heat" width="700" height="560"></canvas><p id="dims"></p></aside></div>
+<aside class="radial"><h2 data-x="compare"></h2><div class="scroll"><table id="scenarios"></table></div></aside>
+<div class="actions"><button id="download" data-x="export"></button><button id="print" data-x="print"></button></div></div>
+<details open><summary data-w="26"></summary><p data-x="theory"></p><p data-x="method"></p><p data-x="stats"></p>
+<p>CUC = 100 [1 − Σ |Iᵢ − Ī| / (N Ī)]<br>DUₗq = 100 Ī₂₅ / Ī</p>
+<a href="https://www.feagri.unicamp.br/labhidraulica/initl/" target="_blank" rel="noopener">INITL · FEAGRI / UNICAMP</a> · <a href="https://www.wcc.nrcs.usda.gov/ftpref/wntsc/waterMgt/irrigation/NEH15/ch11.pdf" target="_blank" rel="noopener">USDA NRCS · Sprinkler Irrigation</a></details>
+<details class="experiment" open><summary data-w="27"></summary><p data-x="project"></p><h3 data-w="28"></h3><p data-x="contrast"></p></details></main>
 <script>
 const strings={
 es:'MÓDULO 01|Relaciones masa-volumen|¿Qué pasa con el aire de los poros cuando agregas agua sin cambiar el volumen del suelo?|Datos de la muestra|Volumen total V (cm³)|Masa seca Mₛ (g)|Masa húmeda M (g)|Densidad de partículas ρₛ (g/cm³)|Restablecer|Volumen de cada fase|Revisa los valores. El volumen, la masa seca y la densidad deben ser positivos. La masa húmeda debe ser al menos igual a la seca y el agua debe caber en los poros. La porosidad debe ser positiva.|Aire|Agua|Sólidos|Las franjas representan volúmenes, no capas del suelo.|Densidad aparente seca|Porosidad total|Humedad volumétrica|Grado de saturación|Ecuaciones y supuestos|Usa masas netas sin recipiente. Se supone volumen constante y densidad del agua ρw = 1 g/cm³. Las fracciones n, θ y S se muestran en porcentaje.|Práctica · Con los datos iniciales, cambia la masa húmeda a 170 g. Predice qué dos indicadores se mantendrán constantes y explica por qué.',
@@ -84,12 +130,12 @@ function update(){
  all('#bar div')[j].style.height=x/v*100+'%';
  all('#key b')[j].textContent=fmt(x)+' cm³';
  });
- all('#masa article strong').forEach((el,j)=>el.textContent=fmt([d/v,100*pores/v,100*water/v,100*water/pores][j])+(j?' %':' g/cm³'));
+ all('#masa article strong').forEach((el,j)=>el.textContent=fmt([d/v,100*pores/v,100*water/v,100*water/pores,100*air/v,100*air/pores][j])+(j?' %':' g/cm³'));
 }
 const copy={
-es:'SOIL PHYSICS LAB  /  0.3|Laboratorio de física de suelos|Explora cómo se distribuyen el agua y el aire en el suelo y qué impulsa el flujo entre sus poros.|Calcula la porosidad y la humedad de una muestra a partir de sus masas y su volumen.|Modifica la carga hidráulica y observa el caudal que atraviesa una columna saturada.|Abrir práctica|MÓDULO 06|Ley de Darcy|Proyecto de clase · ¿Más poros significa mayor caudal?|Compara dos suelos. Mide la porosidad de cada uno y determina Kₛ por separado con un permeámetro. Usa la misma sección y el mismo gradiente en ambas simulaciones. ¿Cómo explicarías que el suelo más poroso conduzca menos agua? Considera el tamaño y la conectividad de los poros.|← Todas las prácticas|¿Qué pasa con el caudal si duplicas la diferencia de carga y mantienes las demás variables constantes?|Conductividad Kₛ (cm/h)|Diferencia de carga ΔH (cm)|Longitud L (cm)|Área transversal A (cm²)|Caudal y gradiente|Ingresa valores positivos. La diferencia de carga puede ser cero.|El punto indica la condición actual. Los ejes se ajustan al cambiar los datos.|Gradiente hidráulico|Flujo de Darcy|Caudal|Flujo saturado, estacionario y unidimensional en una muestra homogénea. ΔH es la carga total de entrada menos la de salida. Se muestra el flujo en sentido descendente de carga. Un cm³ equivale a un mL.|Práctica · Anota el caudal con ΔH de 10 y 20 cm. Después duplica también L. ¿Qué explica el resultado?',
-en:'SOIL PHYSICS LAB  /  0.3|Soil physics laboratory|Explore how water and air share pore space and what drives water through soil.|Calculate porosity and water content from sample masses and volume.|Vary the hydraulic head difference and observe discharge through a saturated column.|Open exercise|MODULE 06|Darcy’s law|Class project · Does more pore space mean higher discharge?|Compare two soils. Measure porosity and determine Kₛ independently with a permeameter. Use the same cross section and gradient in both simulations. Why might the more porous soil transmit less water? Consider pore size and connectivity.|← All exercises|What happens to discharge when you double the head difference and hold everything else constant?|Conductivity Kₛ (cm/h)|Head difference ΔH (cm)|Length L (cm)|Cross-sectional area A (cm²)|Discharge and gradient|Enter positive values. Head difference may be zero.|The point shows current conditions. Axes rescale with the inputs.|Hydraulic gradient|Darcy flux|Discharge|Steady one-dimensional saturated flow in a homogeneous sample. ΔH is inlet minus outlet total head. Flow is shown towards lower head. One cm³ equals one mL.|Exercise · Record discharge for ΔH of 10 and 20 cm. Then double L as well. Explain the result.',
-'pt-BR':'SOIL PHYSICS LAB  /  0.3|Laboratório de física do solo|Explore como a água e o ar dividem os poros e o que impulsiona a água no solo.|Calcule a porosidade e a umidade a partir das massas e do volume da amostra.|Altere a diferença de carga hidráulica e observe a vazão em uma coluna saturada.|Abrir prática|MÓDULO 06|Lei de Darcy|Projeto de aula · Mais poros significam maior vazão?|Compare dois solos. Meça a porosidade e determine Kₛ separadamente com um permeâmetro. Use a mesma seção e o mesmo gradiente nas simulações. Por que o solo mais poroso poderia conduzir menos água? Considere o tamanho e a conectividade dos poros.|← Todas as práticas|O que acontece com a vazão ao dobrar a diferença de carga e manter as demais variáveis constantes?|Condutividade Kₛ (cm/h)|Diferença de carga ΔH (cm)|Comprimento L (cm)|Área transversal A (cm²)|Vazão e gradiente|Insira valores positivos. A diferença de carga pode ser zero.|O ponto indica a condição atual. Os eixos se ajustam aos dados.|Gradiente hidráulico|Fluxo de Darcy|Vazão|Fluxo saturado, permanente e unidimensional em amostra homogênea. ΔH é a carga total na entrada menos a da saída. O fluxo segue para a menor carga. Um cm³ equivale a um mL.|Prática · Anote a vazão para ΔH de 10 e 20 cm. Depois dobre também L. Explique o resultado.'};
+es:'HIDRO SOIL LAB  /  0.4|Laboratorio de física de suelos|Explora cómo se distribuyen el agua y el aire en el suelo y qué impulsa el flujo entre sus poros.|Calcula la porosidad y la humedad de una muestra a partir de sus masas y su volumen.|Modifica la carga hidráulica y observa el caudal que atraviesa una columna saturada.|Abrir práctica|MÓDULO 06|Ley de Darcy|Proyecto de clase · ¿Más poros significa mayor caudal?|Compara dos suelos. Mide la porosidad de cada uno y determina Kₛ por separado con un permeámetro. Usa la misma sección y el mismo gradiente en ambas simulaciones. ¿Cómo explicarías que el suelo más poroso conduzca menos agua? Considera el tamaño y la conectividad de los poros.|← Todas las prácticas|¿Qué pasa con el caudal si duplicas la diferencia de carga y mantienes las demás variables constantes?|Conductividad Kₛ (cm/h)|Diferencia de carga ΔH (cm)|Longitud L (cm)|Área transversal A (cm²)|Caudal y gradiente|Ingresa valores positivos. La diferencia de carga puede ser cero.|El punto indica la condición actual. Los ejes se ajustan al cambiar los datos.|Gradiente hidráulico|Flujo de Darcy|Caudal|Flujo saturado, estacionario y unidimensional en una muestra homogénea. ΔH es la carga total de entrada menos la de salida. Se muestra el flujo en sentido descendente de carga. Un cm³ equivale a un mL.|Práctica · Anota el caudal con ΔH de 10 y 20 cm. Después duplica también L. ¿Qué explica el resultado?',
+en:'HIDRO SOIL LAB  /  0.4|Soil physics laboratory|Explore how water and air share pore space and what drives water through soil.|Calculate porosity and water content from sample masses and volume.|Vary the hydraulic head difference and observe discharge through a saturated column.|Open exercise|MODULE 06|Darcy’s law|Class project · Does more pore space mean higher discharge?|Compare two soils. Measure porosity and determine Kₛ independently with a permeameter. Use the same cross section and gradient in both simulations. Why might the more porous soil transmit less water? Consider pore size and connectivity.|← All exercises|What happens to discharge when you double the head difference and hold everything else constant?|Conductivity Kₛ (cm/h)|Head difference ΔH (cm)|Length L (cm)|Cross-sectional area A (cm²)|Discharge and gradient|Enter positive values. Head difference may be zero.|The point shows current conditions. Axes rescale with the inputs.|Hydraulic gradient|Darcy flux|Discharge|Steady one-dimensional saturated flow in a homogeneous sample. ΔH is inlet minus outlet total head. Flow is shown towards lower head. One cm³ equals one mL.|Exercise · Record discharge for ΔH of 10 and 20 cm. Then double L as well. Explain the result.',
+'pt-BR':'HIDRO SOIL LAB  /  0.4|Laboratório de física do solo|Explore como a água e o ar dividem os poros e o que impulsiona a água no solo.|Calcule a porosidade e a umidade a partir das massas e do volume da amostra.|Altere a diferença de carga hidráulica e observe a vazão em uma coluna saturada.|Abrir prática|MÓDULO 06|Lei de Darcy|Projeto de aula · Mais poros significam maior vazão?|Compare dois solos. Meça a porosidade e determine Kₛ separadamente com um permeâmetro. Use a mesma seção e o mesmo gradiente nas simulações. Por que o solo mais poroso poderia conduzir menos água? Considere o tamanho e a conectividade dos poros.|← Todas as práticas|O que acontece com a vazão ao dobrar a diferença de carga e manter as demais variáveis constantes?|Condutividade Kₛ (cm/h)|Diferença de carga ΔH (cm)|Comprimento L (cm)|Área transversal A (cm²)|Vazão e gradiente|Insira valores positivos. A diferença de carga pode ser zero.|O ponto indica a condição atual. Os eixos se ajustam aos dados.|Gradiente hidráulico|Fluxo de Darcy|Vazão|Fluxo saturado, permanente e unidimensional em amostra homogênea. ΔH é a carga total na entrada menos a da saída. O fluxo segue para a menor carga. Um cm³ equivale a um mL.|Prática · Anote a vazão para ΔH de 10 e 20 cm. Depois dobre também L. Explique o resultado.'};
 const di=all('#darcy aside input'), one=s=>document.querySelector(s);
 function darcy(){
  const [k,h,l,a]=di.map(i=>/^\d+([.,]\d+)?$/.test(i.value.trim())?Number(i.value.replace(',','.')):NaN);
@@ -108,9 +154,9 @@ function darcy(){
  one('#point').setAttribute('cy',168-144*g/max);
 }
 function route(){
- const page=['#masa','#agua','#darcy'].includes(location.hash)?location.hash:'#home';
+ const page=['#masa','#agua','#darcy','#riego'].includes(location.hash)?location.hash:'#home';
  all('main').forEach(e=>e.hidden='#'+e.id!==page);
- document.title=one(page+' h1').textContent+' · Soil Physics Lab';
+ document.title=page==='#home'?'Hidro Soil Lab':one(page+' h1').textContent+' · Hidro Soil Lab';
  window.scrollTo(0,0);
 }
 window.addEventListener('hashchange',route);
@@ -157,10 +203,170 @@ one('#copytheta').onclick=()=>{
 one('#resetwater').onclick=()=>{wi.forEach(e=>e.value=e.defaultValue);one('#badcopy').hidden=true;translate()};
 document.addEventListener('input',refresh);
 
+const translations={"soils": ["Física de suelos", "Soil physics", "Física do solo"], "irrig": ["Riegos", "Irrigation", "Irrigação"], "intro": ["Del agua en los poros a la distribución del riego. Simula un ensayo y contrástalo con tus mediciones.", "From pore water to irrigation distribution. Simulate a test and compare it with measurements.", "Da água nos poros à distribuição da irrigação. Simule um ensaio e compare com suas medições."], "free": ["Porosidad libre de agua", "Air-filled porosity", "Porosidade de aeração"], "frac": ["Poros con aire", "Air-filled fraction of pores", "Fração dos poros com ar"], "airnote": ["La porosidad libre de agua se refiere al volumen total de suelo. El grado de saturación y la fracción de poros con aire se refieren al volumen de poros. Estos dos últimos suman 100 %.", "Air-filled porosity uses total soil volume. Degree of saturation and air-filled fraction of pores use pore volume. These last two sum to 100%.", "A porosidade de aeração usa o volume total do solo. O grau de saturação e a fração dos poros com ar usam o volume dos poros. Estes dois somam 100%."], "spr": ["Calibración de riego por aspersión", "Sprinkler irrigation calibration", "Calibração da irrigação por aspersão"], "desc": ["Simula el traslape de aspersores o analiza una cuadrícula de colectores. Compara la uniformidad y estima el tiempo de riego.", "Simulate sprinkler overlap or analyze a catch-can grid. Compare uniformity and estimate run time.", "Simule a sobreposição de aspersores ou analise uma malha de coletores. Compare a uniformidade e estime o tempo de irrigação."], "rad": ["Perfil radial y traslape", "Radial profile and overlap", "Perfil radial e sobreposição"], "field": ["Cuadrícula de campo", "Field grid", "Malha de campo"], "setup": ["Condiciones del ensayo", "Test conditions", "Condições do ensaio"], "model": ["Aspersor y boquilla", "Sprinkler and nozzle", "Aspersor e bocal"], "pressure": ["Presión (kPa)", "Pressure (kPa)", "Pressão (kPa)"], "flow": ["Caudal medido (m³/h)", "Measured discharge (m³/h)", "Vazão medida (m³/h)"], "optional": ["Opcional", "Optional", "Opcional"], "unit": ["Lectura de colectores", "Catch-can reading", "Leitura dos coletores"], "minutes": ["Duración (min)", "Duration (min)", "Duração (min)"], "diam": ["Diámetro de boca (cm)", "Opening diameter (cm)", "Diâmetro da abertura (cm)"], "goal": ["Lámina media objetivo (mm)", "Target mean depth (mm)", "Lâmina média desejada (mm)"], "sp": ["Entre aspersores (m)", "Along lateral (m)", "Entre aspersores (m)"], "lat": ["Entre laterales (m)", "Between laterals (m)", "Entre linhas laterais (m)"], "arr": ["Disposición", "Layout", "Disposição"], "rect": ["Rectangular", "Rectangular", "Retangular"], "stag": ["Alternada a media distancia", "Staggered half-spacing", "Alternada a meio espaçamento"], "data": ["Datos de colectores", "Catch-can data", "Dados dos coletores"], "radhelp": ["Pega dos columnas por fila, distancia desde el aspersor (m) y lectura. Distancias crecientes, al menos tres puntos. Termina con una lectura cero fuera del alcance.", "Paste two columns per row, distance from sprinkler (m) and reading. Use increasing distances and at least three points. End with a zero reading beyond the wetted radius.", "Cole duas colunas por linha, distância ao aspersor (m) e leitura. Distâncias crescentes e pelo menos três pontos. Termine com leitura zero além do alcance."], "gridhelp": ["Pega cada fila de la cuadrícula en una línea. Usa igual número de columnas y colectores de igual área representada. Incluye los ceros reales. No omitas datos faltantes.", "Paste one grid row per line. Use equal row lengths and equal represented areas. Include real zeros. Do not skip missing readings.", "Cole uma linha da malha por vez. Use o mesmo número de colunas e áreas representadas iguais. Inclua zeros reais. Não omita dados ausentes."], "sep": ["Separa con tabulación, espacio o punto y coma. Usa coma o punto decimal. Sin encabezados.", "Separate with tabs, spaces or semicolons. Use a decimal comma or point. No headers.", "Separe com tabulação, espaço ou ponto e vírgula. Use vírgula ou ponto decimal. Sem cabeçalho."], "demo": ["Cargar ejemplo simulado", "Load simulated example", "Carregar exemplo simulado"], "clear": ["Vaciar lecturas", "Clear readings", "Limpar leituras"], "example": ["Datos simulados para practicar. Sustitúyelos por tus mediciones.", "Simulated practice data. Replace with your measurements.", "Dados simulados para praticar. Substitua por suas medições."], "changed": ["Datos editados · Comprueba las unidades.", "Edited data · Check units.", "Dados editados · Confira as unidades."], "invalid": ["Revisa las lecturas, las unidades y los valores positivos. Se requiere al menos una lectura mayor que cero.", "Check readings, units and positive inputs. At least one positive reading is required.", "Confira as leituras, unidades e valores positivos. É necessária ao menos uma leitura positiva."], "size": ["Usa entre 3 y 200 puntos radiales o una cuadrícula de 2 × 2 a 100 × 100. El radio máximo admisible es diez veces el menor espaciamiento.", "Use 3–200 radial points or a 2 × 2 to 100 × 100 grid. Maximum radius is ten times the smaller spacing.", "Use 3 a 200 pontos radiais ou malha de 2 × 2 a 100 × 100. O raio máximo é dez vezes o menor espaçamento."], "mean": ["Intensidad media", "Mean rate", "Intensidade média"], "depth": ["Lámina media del ensayo", "Mean test depth", "Lâmina média do ensaio"], "run": ["Tiempo para la media objetivo", "Time to target mean", "Tempo para a média desejada"], "low": ["Cuarto inferior", "Low quarter", "Quarto inferior"], "profile": ["Distribución radial", "Radial distribution", "Distribuição radial"], "map": ["Mapa de intensidad", "Application rate map", "Mapa de intensidade"], "estimated": ["Caudal integrado", "Integrated discharge", "Vazão integrada"], "delta": ["Diferencia frente al medido", "Difference vs measured", "Diferença em relação à medida"], "ideal": ["Intensidad nominal de diseño", "Nominal design rate", "Intensidade nominal de projeto"], "compare": ["Comparar espaciamientos", "Compare spacings", "Comparar espaçamentos"], "export": ["Descargar resultados CSV", "Download results CSV", "Baixar resultados CSV"], "print": ["Imprimir informe / PDF", "Print report / PDF", "Imprimir relatório / PDF"], "theory": ["Con colectores circulares, la lámina en mm es 10 V/A para V en mL y área de boca A en cm². La intensidad es 60 veces la lámina dividida por los minutos de ensayo. El tiempo calculado aplica una lámina media bruta. No corrige pérdidas, escorrentía ni déficit del cuarto inferior.", "For circular cans, depth in mm is 10 V/A for V in mL and opening area A in cm². Rate is 60 times depth divided by test minutes. Run time targets a gross mean depth without corrections for losses, runoff or low-quarter deficit.", "Em coletores circulares, a lâmina em mm é 10 V/A para V em mL e área de abertura A em cm². A intensidade é 60 vezes a lâmina dividida pelos minutos do ensaio. O tempo visa uma lâmina média bruta sem corrigir perdas, escoamento ou déficit do quarto inferior."], "method": ["Se interpola linealmente entre radios y se mantiene la primera intensidad hasta el centro. Se integra 2πr I(r)/1000 para obtener m³/h. Se suman todos los aspersores con alcance sobre una celda interior de 48 × 48 puntos, suponiendo simetría radial, presión uniforme y ausencia de viento. La presión y la boquilla documentan el ensayo. Para cambiarlas físicamente se requiere otro perfil.", "Linear interpolation, constant first rate to the center. Integrate 2πr I(r)/1000 for m³/h. All contributing sprinklers are summed over a 48 × 48 interior cell assuming radial symmetry, uniform pressure and no wind. Pressure and nozzle document the test. Changed conditions require another profile.", "Interpolação linear, primeira intensidade constante até o centro. Integra-se 2πr I(r)/1000 para obter m³/h. Somam-se todos os aspersores que atingem uma célula interna de 48 × 48 pontos com simetria radial, pressão uniforme e sem vento. Pressão e bocal documentam o ensaio. Novas condições exigem outro perfil."], "stats": ["CUC mide la desviación absoluta respecto de la media. DUₗq compara la media del 25 % menos regado con la general, ponderando la última observación si es necesario. Cada punto representa la misma área. No se aplica directamente a un transecto de pivote central.", "CUC uses absolute deviations from the mean. DUₗq compares the lowest 25% mean with the overall mean, weighting the boundary observation when necessary. Equal areas per point. Not for a center pivot transect.", "O CUC usa desvios absolutos da média. DUₗq compara a média dos 25% menos irrigados com a geral, ponderando a última observação quando necessário. Áreas iguais por ponto. Não aplicar diretamente a um transecto de pivô central."], "project": ["¿El espaciamiento que mejora el CUC simulado también mejora la uniformidad en campo? Mide el perfil hasta superar el radio mojado. Elige dos marcos y predice sus resultados antes de ensayarlos. En cada marco instala una cuadrícula regular de 4 × 4 o mayor en una celda interior, con colectores centrados en áreas iguales. Repite tres veces y registra presión, viento y duración.", "Does higher simulated CUC translate to the field? Measure beyond the wetted radius. Predict two layouts before testing. In each interior cell, center a regular grid of at least 4 × 4 cans in equal areas. Repeat three times and record pressure, wind and duration.", "O maior CUC simulado se confirma no campo? Meça além do raio molhado. Preveja dois arranjos antes do ensaio. Em cada célula interna, centralize uma malha regular de pelo menos 4 × 4 coletores em áreas iguais. Repita três vezes e registre pressão, vento e duração."], "contrast": ["Compara la predicción radial con los datos de campo para el mismo marco. Expresa las diferencias de CUC y DU en puntos porcentuales. Discute el efecto del viento y de la resolución de la cuadrícula.", "Compare radial prediction with field results for the same layout. Report CUC and DU differences in percentage points. Discuss wind and grid resolution.", "Compare previsão radial e dados de campo para o mesmo arranjo. Expresse diferenças de CUC e DU em pontos percentuais. Discuta vento e resolução da malha."], "cell": ["Celda interior simulada", "Simulated interior cell", "Célula interna simulada"], "spacing": ["Espaciamiento (m)", "Spacing (m)", "Espaçamento (m)"], "dry": ["Área sin cobertura", "Uncovered area", "Área sem cobertura"]};
+const x=k=>translations[k][['es','en','pt-BR'].indexOf(menu.value)];
+const DEMO=['0  9\n1  10\n2  10.5\n3  10.2\n4  9.8\n5  9.4\n6  8.5\n7  7.8\n8  6.8\n9  5.2\n10  3.5\n11  1.7\n12  0','4  5  5  3\n5  6  6  5\n5  6  5  4\n3  4  5  3'];
+const drafts=DEMO.map((v,i)=>({readings:v,unit:i?'mm':'mm/h',duration:'30',diameter:'10',press:'',noz:'',target:'10',demo:true}));
+let mode=0,report=[],delay;
+const value=id=>one('#'+id).value,read=id=>number(one('#'+id));
+function switchTest(m){
+ if(m!==mode)for(const k in drafts[mode])if(k!=='demo')drafts[mode][k]=value(k);
+ mode=m;
+ for(const k in drafts[m])if(k!=='demo')one('#'+k).value=drafts[m][k];
+ all('.radial').forEach(el=>el.hidden=!!m);
+ ['rad','field'].forEach((id,i)=>one('#'+id).setAttribute('aria-pressed',String(i===m)));
+ calculate();
+}
+function stats(a){
+ const n=a.length,avg=a.reduce((v,w)=>v+w,0)/n;
+ if(!(avg>0&&Number.isFinite(avg)))throw 'invalid';
+ const b=[...a].sort((u,v)=>u-v),q=n/4;
+ let low=0;
+ for(let i=0;i<q;i++)low+=b[i]*Math.min(q-i,1);
+ return {avg,cu:100*(1-a.reduce((s,v)=>s+Math.abs(v-avg),0)/(avg*n)),du:100*low/q/avg,zero:100*b.filter(v=>!v).length/n};
+}
+function radial(rows){
+ const p=rows.map(a=>a.slice());
+ if(p[0][0]>0)p.unshift([0,p[0][1]]);
+ let Q=0;
+ for(let i=1;i<p.length;i++){
+  const [a,f]=p[i-1],[b,g]=p[i];
+  Q+=2*Math.PI*(b-a)*(a*f+(a+b)*(f+g)+b*g)/6000;
+ }
+ const radius=p.at(-1)[0];
+ function rate(r){
+  if(r>=radius)return 0;
+  let a=0,b=p.length-1;
+  while(b-a>1){const m=(a+b)>>1;if(p[m][0]>r)b=m;else a=m}
+  return p[a][1]+(p[b][1]-p[a][1])*(r-p[a][0])/(p[b][0]-p[a][0]);
+ }
+ return {Q,radius,rate,p};
+}
+function overlap(profile,w,h,shift){
+ const {radius:R,rate}=profile,N=48,grid=Array(N*N).fill(0);
+ for(let j=Math.ceil(-R/h);j<=1+R/h;j++){
+  const offset=(j%2&&shift) ? 0.5 : 0;
+  for(let i=Math.ceil(-R/w-offset);i<=1+R/w-offset;i++){
+   const cx=(i+offset)*w,cy=j*h;
+   for(let b=Math.max(0,Math.floor((cy-R)*N/h));b<Math.min(N,(cy+R)*N/h);b++){
+    const dy=(b+.5)*h/N-cy;
+    for(let a=Math.max(0,Math.floor((cx-R)*N/w));a<Math.min(N,(cx+R)*N/w);a++){
+     const dx=(a+.5)*w/N-cx,r2=dx*dx+dy*dy;
+     if(r2<R*R)grid[b*N+a]+=rate(Math.sqrt(r2));
+    }
+   }
+  }
+ }
+ return grid;
+}
+function chart(profile){
+ const c=one('#line').getContext('2d'),max=Math.max(...profile.p.map(p=>p[1]));
+ c.clearRect(0,0,700,470);c.font='22px system-ui';c.textAlign='right';c.fillStyle='#164966';
+ for(let j=0;j<=4;j++){
+  c.fillText(fmt(max*j/4),92,399-84*j);c.fillStyle='#dce8eb';c.fillRect(102,392-84*j,540,2);c.fillStyle='#164966';
+  c.fillText(fmt(profile.radius*j/4),115+135*j,429);
+ }
+ c.fillText('mm/h',98,30);c.fillText('r (m)',676,462);
+ const pts=profile.p.map(([r,f])=>[102+r*540/profile.radius,392-f*336/max]);
+ c.beginPath();pts.forEach(([u,v])=>c.lineTo(u,v));c.strokeStyle='#087ca2';c.lineWidth=5;c.stroke();
+ for(const [u,v] of pts){c.beginPath();c.arc(u,v,6,0,2*Math.PI);c.fill()}
+}
+function heat(grid,n,m){
+ const c=one('#heat').getContext('2d'),max=Math.max(...grid);
+ c.clearRect(0,0,700,560);
+ const color=v=>'hsl('+(38+168*v)+' 62% '+(88-57*v)+'%)';
+ const s=Math.min(648/n,432/m),x0=(700-n*s)/2,y0=(456-m*s)/2;
+ grid.forEach((v,i)=>{
+  const u=x0+i%n*s,y=y0+Math.floor(i/n)*s;
+  c.fillStyle=color(v/max);c.fillRect(u,y,s+.45,s+.45);
+  if(s>=50){c.fillStyle=v/max>.62?'white':'#153f57';c.textAlign='center';c.font=Math.min(26,s/4)+'px system-ui';c.fillText(fmt(v),u+s/2,y+s/2+6,s-3)}
+ });
+ for(let i=0;i<600;i++){c.fillStyle=color(i/599);c.fillRect(50+i,480,1,20)}
+ c.fillStyle='#153f57';c.font='22px system-ui';c.textAlign='left';c.fillText('0',50,535);c.textAlign='right';c.fillText(fmt(max)+' mm/h',650,535);
+}
+function calculate(){
+ const unit=value('unit'),t=read('duration'),d=read('diameter'),target=read('target'),ml=unit==='mL',sx=read('sx'),sy=read('sy'),Q=read('dis'),shift=+value('styleS');
+ one('#mouth').hidden=!ml;
+ one('#instructions').textContent=x(mode?'gridhelp':'radhelp');
+ one('#source').textContent=x(drafts[mode].demo?'example':'changed');
+ one('#raw').textContent=value('readings');
+ one('#calc').hidden=true;one('#bad').hidden=true;
+ report=[];
+ try{
+  const valid=v=>Number.isFinite(v)&&v>0;
+  if(![t,target,...(ml?[d]:[]),...(mode?[]:[sx,sy])].every(valid)||(!mode&&value('dis')&&!valid(Q))||(value('press')&&!valid(read('press'))))throw 'invalid';
+  const raw=value('readings').trim();
+  if(!raw||raw.length>160000||/[;\t] *[;\t]/.test(raw))throw 'invalid';
+  const rows=raw.split(/\r?\n/).map(row=>row.trim().split(/\s*[;\t]\s*| +/).map(s=>number({value:s})));
+  const cols=rows[0].length;
+  if(rows.some(r=>r.length!==cols||r.some(v=>!Number.isFinite(v)||v<0)))throw 'invalid';
+  const factor=unit==='mm/h'?1:60/t*(ml?40/(Math.PI*d*d):1);
+  let grid,n,m,summary,extra=[],cases=[];
+  if(!mode){
+   if(cols!==2||rows.some(([r],i)=>i&&r<=rows[i-1][0])||rows.at(-1)[1]!==0)throw 'invalid';
+   if(rows.length<3||rows.length>200||rows.at(-1)[0]>10*Math.min(sx,sy))throw 'size';
+   const p=radial(rows.map(([r,f])=>[r,f*factor]));
+   grid=overlap(p,sx,sy,shift);n=m=48;summary=stats(grid);
+   chart(p);
+   extra=[[x('estimated'),p.Q,'m³/h']];
+   if(valid(Q))extra.push([x('delta'),100*(p.Q-Q)/Q,'%'],[x('ideal'),1000*Q/(sx*sy),'mm/h']);
+   one('#balance').innerHTML=extra.map(([l,v,u])=>'<div><dt>'+l+'</dt><dd>'+fmt(v)+' '+u+'</dd></div>').join('');
+   one('#dims').textContent=x('cell')+' · '+fmt(sx)+' × '+fmt(sy)+' m · 48 × 48';
+   cases=[[x('spacing'),'mm/h','CUC (%)','DUₗq (%)','min']];
+   for(const k of [.8,1,1.2]){
+    const z=k===1?summary:stats(overlap(p,sx*k,sy*k,shift));
+    cases.push([fmt(sx*k)+' × '+fmt(sy*k),z.avg,z.cu,z.du,60*target/z.avg]);
+   }
+   one('#scenarios').innerHTML=cases.map((row,i)=>'<tr class="'+(i===2?'current':'')+'">'+row.map(v=>'<td>'+(typeof v==='number'?fmt(v):v)+'</td>').join('')+'</tr>').join('');
+  }else{
+   n=cols;m=rows.length;
+   if(Math.min(n,m)<2||Math.max(n,m)>100)throw 'size';
+   grid=rows.flat().map(z=>z*factor);summary=stats(grid);
+   one('#dims').textContent=m+' × '+n+' · '+grid.length;
+  }
+  const {avg,cu,du,zero}=summary;
+  heat(grid,n,m);
+  const metrics=[[x('mean'),avg,'mm/h'],[x('depth'),avg*t/60,'mm'],['CUC · Christiansen',cu,'%'],['DUₗq · '+x('low'),du,'%'],[x('run'),60*target/avg,'min'],[x('dry'),zero,'%']];
+  one('#metrics').innerHTML=metrics.map(([l,v,u])=>'<div><span>'+l+'</span><b>'+fmt(v)+' '+u+'</b></div>').join('');
+  report=[['Hidro Soil Lab 0.4',x(mode?'field':'rad')],[one('#source').textContent],[x('model'),value('noz')],[x('pressure'),value('press')],[x('minutes'),t],[x('goal'),target],...(ml?[[x('diam'),d]]:[]),...(mode?[]:[[x('flow'),value('dis')],[x('arr'),x(shift?'stag':'rect')],[x('sp'),sx],[x('lat'),sy]]),...metrics,...extra,[],...cases,[],[x('data'),unit],...rows,[],[x('map'),'mm/h']];
+  for(let j=0;j<m;j++)report.push(grid.slice(j*n,(j+1)*n));
+  one('#calc').hidden=false;
+ }catch(e){one('#bad').textContent=x(e==='size'?'size':'invalid');one('#bad').hidden=false;if(typeof e!=='string')console.error(e)}
+}
+one('#riego').addEventListener('input',e=>{
+ if(['readings','unit','diameter','duration'].includes(e.target.id))drafts[mode].demo=false;
+ clearTimeout(delay);one('#calc').hidden=true;delay=setTimeout(calculate,160);
+});
+one('#rad').onclick=()=>switchTest(0);
+one('#field').onclick=()=>switchTest(1);
+one('#demo').onclick=()=>{
+ one('#readings').value=DEMO[mode];one('#unit').value=mode?'mm':'mm/h';one('#duration').value='30';
+ for(const [id,val] of Object.entries({press:'',dis:'',noz:'',target:'10',sx:'12',sy:'12',styleS:'0',diameter:'10'}))one('#'+id).value=val;
+ drafts[mode].demo=true;calculate()
+};
+one('#clear').onclick=()=>{one('#readings').value='';drafts[mode].demo=false;calculate();one('#readings').focus()};
+one('#print').onclick=()=>window.print();
+one('#download').onclick=()=>{
+ const cell=v=>{
+ let s=String(v);
+ if(typeof v==='number')s=String(+v.toFixed(7)).replace('.',menu.value==='en'?'.':',');
+ else if(/^\s*[=+@-]/.test(s))s="'"+s;
+ return '"'+s.replaceAll('"','""')+'"'
+ };
+ const a=document.createElement('a');a.download='Hidro-Soil-Lab-'+(mode?'campo':'radial')+'.csv';
+ a.href=URL.createObjectURL(new Blob(['\ufeff'+report.map(r=>r.map(cell).join(';')).join('\r\n')],{type:'text/csv;charset=utf-8'}));a.click();setTimeout(()=>URL.revokeObjectURL(a.href),5000)
+};
+function languageSpr(){
+ all('[data-x]').forEach(el=>el.textContent=x(el.dataset.x));
+ for(const id of ['noz','press','dis'])one('#'+id).placeholder=x('optional');
+ calculate();
+}
+switchTest(0);
+
 function translate(){
  const lang=menu.value, labels=strings[lang].split('|');
  document.documentElement.lang=lang;
- document.title=labels[1]+' · Soil Physics Lab';
+ document.title=labels[1]+' · Hidro Soil Lab';
  all('[data-t]').forEach(el=>el.textContent=labels[el.dataset.t]);
  [...inputs,...di,...wi,...samples].forEach(i=>i.value=i.value.replace(/[.,]/,lang==='en'?'.':','));
  try{localStorage.setItem('soil.lang',lang)}catch{}
@@ -169,7 +375,7 @@ function translate(){
  all('[data-w]').forEach(e=>e.textContent=tr(+e.dataset.w));
  all('.mod').forEach(e=>e.textContent=labels[0].replace('01','02'));
  one('#formula').textContent=({'es':'Usa θ y p en fracción decimal y Z en mm. CTA = LAA = (θCC − θPMP) × Z. CRA = LARA = p × CTA.',en:'Use fractions for θ and p and mm for Z. CC = FC, PMP = PWP. CTA = TAW = (θCC − θPMP) × Z. RAW = p × TAW.','pt-BR':'Use θ e p em fração decimal e Z em mm. CTA = CAD = (θCC − θPMP) × Z. AFD = p × CAD.'})[lang];
- update();darcy();refresh();route();
+ update();darcy();refresh();languageSpr();route();
 }
 try{const saved=localStorage.getItem('soil.lang');if(Object.prototype.hasOwnProperty.call(strings,saved))menu.value=saved}catch{}
 menu.onchange=translate;
