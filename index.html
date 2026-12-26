@@ -23,7 +23,7 @@ a{color:inherit;text-decoration:none}nav a{display:flex;align-items:center;gap:1
 </style>
 <main id="home">
 <div id="mobile12"><div class="row12"><span id="status12" role="status"></span><button id="install12"><span data-six="Instalar app|Install app|Instalar app"></span></button></div><div id="help12" hidden></div>
-<details id="pack12"><summary><span data-six="Preparar salida de campo|Prepare for fieldwork|Preparar saída de campo"></span></summary><p><span data-six="Antes de salir, abre la app desde su ícono con conexión y espera la confirmación. Los ensayos se guardan en este dispositivo. Exporta una copia desde el cuaderno antes de borrar los datos del navegador. Los enlaces externos requieren internet.|Open the installed app online and wait for confirmation before leaving. Trials stay on this device. Export a copy from the notebook before clearing browser data. External links require internet.|Abra o app instalado com internet e aguarde a confirmação antes de sair. Os ensaios ficam neste dispositivo. Exporte uma cópia pelo caderno antes de limpar os dados do navegador. Links externos exigem internet."></span></p><button id="pdf12" disabled></button><p id="pdfmsg12" role="status"></p></details></div><div class="hero"><div><small data-y="lab"></small> · 0.25<h1 data-y="headline"></h1><p data-y="pitch"></p><div class="jump"><a href="#suelos" data-x="soils"></a><a href="#riegos" data-x="irrig"></a><a href="#drenaje"><span data-six="Drenaje|Drainage|Drenagem"></span></a></div></div>
+<details id="pack12"><summary><span data-six="Preparar salida de campo|Prepare for fieldwork|Preparar saída de campo"></span></summary><p><span data-six="Antes de salir, abre la app desde su ícono con conexión y espera la confirmación. Los ensayos se guardan en este dispositivo. Exporta una copia desde el cuaderno antes de borrar los datos del navegador. Los enlaces externos requieren internet.|Open the installed app online and wait for confirmation before leaving. Trials stay on this device. Export a copy from the notebook before clearing browser data. External links require internet.|Abra o app instalado com internet e aguarde a confirmação antes de sair. Os ensaios ficam neste dispositivo. Exporte uma cópia pelo caderno antes de limpar os dados do navegador. Links externos exigem internet."></span></p><button id="pdf12" disabled></button><p id="pdfmsg12" role="status"></p></details></div><div class="hero"><div><small data-y="lab"></small> · 0.25.1<h1 data-y="headline"></h1><p data-y="pitch"></p><div class="jump"><a href="#suelos" data-x="soils"></a><a href="#riegos" data-x="irrig"></a><a href="#drenaje"><span data-six="Drenaje|Drainage|Drenagem"></span></a></div></div>
 <svg viewBox="0 0 400 250" aria-hidden="true">
 <defs><pattern id="grain" width="31" height="25" patternUnits="userSpaceOnUse"><circle cx="5" cy="8" r="2" fill="#ffdfa3"/><path d="M16 19l5 -3" stroke="#522f22" stroke-width="3"/></pattern><clipPath id="cut"><rect x="12" y="7" width="375" height="230" rx="110"/></clipPath></defs>
 <g clip-path="url(#cut)"><rect width="400" height="250" fill="#e1ebdd"/><circle cx="293" cy="62" r="36" fill="#edb852"/>
@@ -726,13 +726,26 @@ main math{max-width:100%;overflow:auto}main figure,main aside,main details,main 
 #pulse24 th,#pulse24 td{padding:8px;position:static}#table24 td:first-child,#table24 th:first-child{text-align:left}
 #pulse24 .focus24{background:#d1eee3}#table24 table{min-width:590px}#pulse24 #c16export24{margin:14px 0}
 </style><style>
-#hill25 .kn25,#data25{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
-#hill25 output{float:right;color:#086457;font-weight:800}#hill25 input{width:100%;accent-color:#107968;margin:6px 0}#hill25 label{margin:0;display:block}#hill25 select{width:100%}
-#scene25 svg{width:100%;display:block;border-radius:14px;margin:12px auto;max-width:870px}
-#bar25{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:14px}#bar25 label{flex:1;min-width:110px}
-#data25{grid-template-columns:repeat(4,minmax(0,1fr))}#data25 div{padding:10px;border-radius:10px;background:#eef5f6;color:#184852;font-size:14px;border-top:4px solid var(--tone)}#data25 strong{display:block;font-size:18px}
-#hill25 details{margin-top:14px}#hill25 summary{cursor:pointer;font-weight:bold}
-@media(max-width:720px){#hill25 .kn25,#data25{grid-template-columns:repeat(2,minmax(0,1fr))}#hill25 button{font-size:12px;padding:8px}}
+#hill25{display:block;min-width:0;margin:22px 0;container-type:inline-size}
+#hill25 h2{margin:0 0 10px}
+#hill25 .kn25,#data25{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px 22px}
+#hill25 .kn25{background:#f4f8f6;border-radius:14px;padding:16px;margin:16px 0}
+#hill25 label{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:6px 8px;margin:0;min-width:0;font-size:15px;font-weight:600;line-height:1.35}
+#hill25 output{color:#086457;font-size:18px;font-weight:750;white-space:nowrap}
+#hill25 input,#hill25 select{grid-column:1/-1;width:100%;max-width:none;min-width:0;box-sizing:border-box;margin:0;accent-color:#107968}
+#hill25 input{padding:0;height:30px;cursor:pointer}
+#hill25 select{padding:7px 9px;border:1px solid #b5cfc4;border-radius:8px;background:white}
+#scene25 svg{width:100%;height:auto;max-height:none;display:block;border-radius:14px;margin:16px auto;max-width:870px}
+#bar25{display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:center;gap:18px;margin:12px auto 20px;max-width:870px}
+#hill25 button{font-size:15px;max-width:100%;padding:11px 16px}
+#data25{grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+#data25 div{padding:12px;border-radius:10px;background:#eef5f6;color:#184852;font-size:14px;border-top:4px solid var(--tone);overflow-wrap:anywhere}
+#data25 strong{display:block;font-size:clamp(16px,2cqi,21px);margin-top:5px}
+#hill25 details{margin-top:18px;overflow-wrap:anywhere}#hill25 summary{cursor:pointer;font-weight:bold}
+#hill25 math{display:block;overflow:auto;font-size:20px;text-align:center;margin:14px auto}
+@container (max-width:760px){#hill25 .kn25,#data25{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}}
+@container (max-width:540px){#hill25 .kn25{grid-template-columns:1fr;padding:12px}#bar25{grid-template-columns:1fr 1fr;gap:10px}#bar25 label{grid-area:1/1/2/-1}#hill25 button{font-size:14px;padding:10px 6px}#data25 div{padding:9px}}
+@container (max-width:285px){#data25,#bar25{grid-template-columns:1fr}}
 </style><script>
 const strings={
 es:'MÓDULO 01|Relaciones masa-volumen|¿Qué pasa con el aire de los poros cuando agregas agua sin cambiar el volumen del suelo?|Datos de la muestra|Volumen total V (cm³)|Masa seca Mₛ (g)|Masa húmeda M (g)|Densidad de partículas ρₛ (g/cm³)|Restablecer|Volumen de cada fase|Revisa los valores. El volumen, la masa seca y la densidad deben ser positivos. La masa húmeda debe ser al menos igual a la seca y el agua debe caber en los poros. La porosidad debe ser positiva.|Aire|Agua|Sólidos|Las franjas representan volúmenes, no capas del suelo.|Densidad aparente seca|Porosidad total|Humedad volumétrica|Grado de saturación|Ecuaciones y supuestos|Usa masas netas sin recipiente. Se supone volumen constante y densidad del agua ρw = 1 g/cm³. Las fracciones n, θ y S se muestran en porcentaje.|Práctica · Con los datos iniciales, cambia la masa húmeda a 170 g. Predice qué dos indicadores se mantendrán constantes y explica por qué.',
@@ -950,7 +963,7 @@ let mean21=null;function calculate(){mean21=null;
   heat(grid,n,m);
   const metrics=[[x('mean'),avg,'mm/h'],[x('depth'),avg*t/60,'mm'],['CUC · Christiansen',cu,'%'],['DUₗq · '+x('low'),du,'%'],[x('run'),60*target/avg,'min'],[x('dry'),zero,'%']];
   one('#metrics').innerHTML=metrics.map(([l,v,u])=>'<div><span>'+l+'</span><b>'+fmt(v)+' '+u+'</b></div>').join('');
-  report=[['Hidro Soil Lab - SiCap - FCA/UNAL 0.25',x(mode?'field':'rad')],[one('#source').textContent],[x('model'),value('noz')],[x('pressure'),value('press')],[x('minutes'),t],[x('goal'),target],...(ml?[[x('diam'),d]]:[]),...(mode?[]:[[x('flow'),value('dis')],[x('arr'),x(shift?'stag':'rect')],[x('sp'),sx],[x('lat'),sy]]),...metrics,...extra,[],...cases,[],[x('data'),unit],...rows,[],[x('map'),'mm/h']];
+  report=[['Hidro Soil Lab - SiCap - FCA/UNAL 0.25.1',x(mode?'field':'rad')],[one('#source').textContent],[x('model'),value('noz')],[x('pressure'),value('press')],[x('minutes'),t],[x('goal'),target],...(ml?[[x('diam'),d]]:[]),...(mode?[]:[[x('flow'),value('dis')],[x('arr'),x(shift?'stag':'rect')],[x('sp'),sx],[x('lat'),sy]]),...metrics,...extra,[],...cases,[],[x('data'),unit],...rows,[],[x('map'),'mm/h']];
   for(let j=0;j<m;j++)report.push(grid.slice(j*n,(j+1)*n));
   one('#calc').hidden=false;mean21=avg;
  }catch(e){one('#bad').textContent=x(e==='size'?'size':'invalid');one('#bad').hidden=false;if(typeof e!=='string')console.error(e)}
@@ -1473,7 +1486,7 @@ function refresh7(){
  res.querySelectorAll('[data-six]').forEach(e=>e.textContent=t6(e.dataset.six));
  res.querySelectorAll('tbody tr').forEach((e,i)=>{if(flag[i])e.className='flag'});
  csv.disabled=false;csv.onclick=()=>{
- let data=[['Hidro Soil Lab - SiCap - FCA/UNAL 0.25',g7('crop').selectedOptions[0].textContent,g7('sys').selectedOptions[0].textContent],['V (m³/ha)',V,'F',F,'Vs (L/ha)',vs],['mmol/L',fail?warn:''],hdr.map(t6),...rows,[],[t6(T7),t6(P7),'kg/ha','g/L'],...product];
+ let data=[['Hidro Soil Lab - SiCap - FCA/UNAL 0.25.1',g7('crop').selectedOptions[0].textContent,g7('sys').selectedOptions[0].textContent],['V (m³/ha)',V,'F',F,'Vs (L/ha)',vs],['mmol/L',fail?warn:''],hdr.map(t6),...rows,[],[t6(T7),t6(P7),'kg/ha','g/L'],...product];
  const a=document.createElement('a');a.download='Hidro-R10-ABC.csv';a.href=URL.createObjectURL(new Blob(['\ufeff'+data.map(row=>row.map(v=>typeof v==='number'?String(v).replace('.',menu.value==='en'?'.':','):'"'+v.replaceAll('"','""')+'"').join(';')).join('\r\n')],{type:'text/csv'}));a.click();setTimeout(()=>URL.revokeObjectURL(a.href),2000)
  }
  }catch(e){res.textContent=e.message}
