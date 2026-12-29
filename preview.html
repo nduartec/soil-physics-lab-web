@@ -103,7 +103,7 @@ details p{max-width:77ch}summary{cursor:pointer}.experiment{border-top:4px solid
 #fs09 .scale40{display:inline-block;width:125px;height:12px;background:linear-gradient(90deg,#f7ecca,#094c85)}
 #fs09 #m35out40{scroll-margin-top:12px}
 .feed42{padding:18px;background:#edf6f1;border-radius:15px;margin:12px 0}.feed42 .bar35{align-items:center}#m35balance42{border-left:4px solid #a95220;padding-left:8px}#fs09 #m35threshold42[hidden]{display:none}</style>
-<header><nav><a href="#home"><svg viewBox="0 0 44 44" aria-hidden="true"><path d="M5 22Q5 14 21 2Q38 16 38 22A16.5 16.5 0 1 1 5 22" fill="#a7d8be"/><path d="M7 24Q13 19 22 24T37 23M8 30Q14 25 22 30T36 29" fill="none" stroke="#13463d" stroke-width="3"/></svg><span>Hidro Soil Lab <span style="white-space:nowrap">- SiCap - FCA/UNAL</span></span></a><a id="classic46" class="classic46" href="./?v=045" data-six="Volver a 0.45|Back to 0.45|Voltar à 0.45"></a><button id="book" data-y="book"></button><select id="language" aria-label="Idioma / Language / Idioma"><option value="es">Español</option><option value="en">English</option><option value="pt-BR">Português (BR)</option></select></nav></header>
+<header><nav><a href="#home"><svg viewBox="0 0 44 44" aria-hidden="true"><path d="M5 22Q5 14 21 2Q38 16 38 22A16.5 16.5 0 1 1 5 22" fill="#a7d8be"/><path d="M7 24Q13 19 22 24T37 23M8 30Q14 25 22 30T36 29" fill="none" stroke="#13463d" stroke-width="3"/></svg><span>Hidro Soil Lab <span style="white-space:nowrap">- SiCap - FCA/UNAL</span></span></a><a id="classic46" class="classic46" href="./classic.html" data-six="Volver a 0.45|Back to 0.45|Voltar à 0.45"></a><button id="book" data-y="book"></button><select id="language" aria-label="Idioma / Language / Idioma"><option value="es">Español</option><option value="en">English</option><option value="pt-BR">Português (BR)</option></select></nav></header>
 <style>
 a{color:inherit;text-decoration:none}nav a{display:flex;align-items:center;gap:10px}nav svg{width:31px}
 #home{padding-top:38px}.hero{display:grid;grid-template-columns:1.2fr 1fr;align-items:center;gap:24px}
@@ -1263,7 +1263,7 @@ function guide46(page){
  const root=one(page);
  const classic=one('#classic46');
  if(!root||!classic)return;
- classic.href='./?v=045'+location.hash;
+ classic.href='./classic.html'+location.hash;
  if(page==='#home')return;
  const hydro=page==='#fs09',p=part36(),id=hydro?p:page==='#fs7'&&location.hash==='#fs7-2'?'fs7-2':page.slice(1);
  const data=guides46[id];if(!data)return;
