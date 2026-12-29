@@ -4128,7 +4128,7 @@ function graphic35(grid,f,trace,limit,x,y,z){
  for(let a=0;a<=x;a++)s+=poly([pt(a,y+1,c),pt(a+1,y+1,c),pt(a+1,y+1,c+1),pt(a,y+1,c+1)],idx(a,y,c));
  for(let b=0;b<=y;b++)s+=poly([pt(x+1,b,c),pt(x+1,b+1,c),pt(x+1,b+1,c+1),pt(x+1,b,c+1)],idx(x,b,c))
  }
- s+='<circle cx="'+pt(x+1,y+1,z)+'" r="5" fill="#ffda57" stroke="#203836"/><text x="270" y="44">X ↘</text><text x="30" y="44">↙ Y</text><text x="159" y="337">Z ↓</text>'
+ s+='<circle cx="'+pt(x+1,y+1,z).replace(',', '" cy="')+'" r="5" fill="#ffda57" stroke="#203836"/><text x="270" y="44">X ↘</text><text x="30" y="44">↙ Y</text><text x="159" y="337">Z ↓</text>'
  }else{
  const w=nx>1?27:90,left=(345-w*nx)/2;
  for(let c=0;c<10;c++){
